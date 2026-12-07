@@ -22,7 +22,7 @@ npm run build
 npm run preview
 ```
 
-Windows 用户也可以在完成 `npm install` 后直接双击 `风叶穿行.bat` 启动游戏。
+可以在完成 `npm install` 后运行 `biliLeafDash.ps1` 启动游戏。
 
 ## 操作方法
 
