@@ -1,1 +1,2 @@
-http-server
+@echo off
+npm run dev -- --open

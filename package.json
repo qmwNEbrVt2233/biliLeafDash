@@ -1,0 +1,23 @@
+{
+  "name": "bili-leaf-dash",
+  "version": "1.0.0",
+  "description": "风叶穿行 - 2022年春季B站首页版头像素风平台跳跃小游戏 (TypeScript重写版)",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "gl-matrix": "^3.4.3",
+    "matter-js": "0.18.0"
+  },
+  "devDependencies": {
+    "@types/matter-js": "^0.18.0",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0"
+  }
+}
